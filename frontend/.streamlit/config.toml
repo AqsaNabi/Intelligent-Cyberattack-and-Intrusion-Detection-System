@@ -1,0 +1,13 @@
+
+[client]
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#A78373"
+backgroundColor = "#F7F3EF"
+secondaryBackgroundColor = "#E9DED5"
+textColor = "#493A35"
+font = "sans serif"
+[server]
+maxUploadSize = 500
