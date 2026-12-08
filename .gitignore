@@ -4,3 +4,12 @@ __pycache__/
 venv/
 myenv/
 backend/myenv/
+# Uploaded datasets
+data/uploads/
+frontend/myenv/
+frontend/__pycache__/
+frontend/**/__pycache__/
+# Ignore raw datasets and uploads
+data/raw/
+data/uploads/
+*.csv
