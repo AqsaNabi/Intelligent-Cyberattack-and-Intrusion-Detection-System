@@ -7,7 +7,8 @@ from backend.routes import (
     detection_routes,
     alert_routes,
     incident_routes,
-    metrics_routes
+    metrics_routes,
+    live_routes
 )
 
 
@@ -24,6 +25,7 @@ app.include_router(detection_routes.router)
 app.include_router(alert_routes.router)
 app.include_router(incident_routes.router)
 app.include_router(metrics_routes.router)
+app.include_router(live_routes.router)
 
 
 @app.get("/")

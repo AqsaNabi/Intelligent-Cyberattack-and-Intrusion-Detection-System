@@ -1,0 +1,245 @@
+{
+    "model_name": "Random Forest",
+    "accuracy": 0.9983039113880235,
+    "classification_report": {
+        "BENIGN": {
+            "precision": 0.9990482869164496,
+            "recall": 0.99725,
+            "f1-score": 0.9981483335001501,
+            "support": 20000.0
+        },
+        "Bot": {
+            "precision": 0.9301204819277108,
+            "recall": 0.9821882951653944,
+            "f1-score": 0.9554455445544554,
+            "support": 393.0
+        },
+        "DDoS": {
+            "precision": 0.9996999699969997,
+            "recall": 0.9996,
+            "f1-score": 0.999649982499125,
+            "support": 10000.0
+        },
+        "DoS GoldenEye": {
+            "precision": 0.9946808510638298,
+            "recall": 0.9990286546867412,
+            "f1-score": 0.996850012115338,
+            "support": 2059.0
+        },
+        "DoS Hulk": {
+            "precision": 0.998600699650175,
+            "recall": 0.9991,
+            "f1-score": 0.998850287428143,
+            "support": 10000.0
+        },
+        "DoS Slowhttptest": {
+            "precision": 0.9936421435059037,
+            "recall": 0.9945454545454545,
+            "f1-score": 0.9940935938209905,
+            "support": 1100.0
+        },
+        "DoS slowloris": {
+            "precision": 0.9956822107081175,
+            "recall": 0.994823123382226,
+            "f1-score": 0.9952524816573155,
+            "support": 1159.0
+        },
+        "FTP-Patator": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1588.0
+        },
+        "PortScan": {
+            "precision": 0.9992001599680064,
+            "recall": 0.9994,
+            "f1-score": 0.9993000699930007,
+            "support": 10000.0
+        },
+        "SSH-Patator": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1180.0
+        },
+        "Web Attack - Brute Force": {
+            "precision": 0.9933333333333333,
+            "recall": 0.9900332225913622,
+            "f1-score": 0.9916805324459235,
+            "support": 301.0
+        },
+        "accuracy": 0.9983039113880235,
+        "macro avg": {
+            "precision": 0.9912734670064115,
+            "recall": 0.9959971591246526,
+            "f1-score": 0.9935700761831311,
+            "support": 57780.0
+        },
+        "weighted avg": {
+            "precision": 0.998330817404281,
+            "recall": 0.9983039113880235,
+            "f1-score": 0.9983120588935828,
+            "support": 57780.0
+        }
+    },
+    "labels": [
+        "BENIGN",
+        "Bot",
+        "DDoS",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "PortScan",
+        "SSH-Patator",
+        "Web Attack - Brute Force"
+    ],
+    "confusion_matrix": [
+        [
+            19945,
+            29,
+            3,
+            1,
+            7,
+            6,
+            1,
+            0,
+            8,
+            0,
+            0
+        ],
+        [
+            7,
+            386,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            3,
+            0,
+            9996,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            2057,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            9,
+            9991,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1094,
+            3,
+            0,
+            0,
+            0,
+            1
+        ],
+        [
+            2,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1153,
+            0,
+            0,
+            0,
+            1
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1588,
+            0,
+            0,
+            0
+        ],
+        [
+            2,
+            0,
+            0,
+            0,
+            3,
+            0,
+            1,
+            0,
+            9994,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1180,
+            0
+        ],
+        [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            298
+        ]
+    ],
+    "training_records": 231116,
+    "testing_records": 57780
+}

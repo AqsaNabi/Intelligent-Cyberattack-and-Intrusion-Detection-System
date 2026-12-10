@@ -27,6 +27,7 @@ def show_sidebar():
         pages = [
             "Overview",
             "Traffic Analysis",
+            "Live Monitoring",
             "Detection Results",
             "Security Alerts",
             "Incidents",

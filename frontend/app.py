@@ -8,6 +8,7 @@ from pages.login import show_login
 from pages.register import show_register
 from pages.overview import show_overview
 from pages.traffic_analysis import show_traffic_analysis
+from pages.live_monitoring import show_live_monitoring
 from pages.detection_results import show_detection_results
 from pages.security_alerts import show_security_alerts
 from pages.incidents import show_incidents
@@ -79,7 +80,9 @@ def main():
     if selected_page == "Overview":
         show_overview()
     elif selected_page == "Traffic Analysis":
-     show_traffic_analysis()
+        show_traffic_analysis()
+    elif selected_page == "Live Monitoring":
+        show_live_monitoring()
     elif selected_page == "Detection Results":
         show_detection_results()
     elif selected_page == "Security Alerts":
